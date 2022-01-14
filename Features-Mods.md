@@ -56,6 +56,11 @@ We want to change `x_start_point` and `y_start_point` of entry with id `2`
 id,x_start_point,y_start_point
 2,-7,0
 ```
+Logs:
+```
+[Info   :Memoria IL2CPP] [Mod] Merging data from %StreamingAssets%\Mods\MyFirstMod\Assets/GameAssets/Serial/Data/Master/encount_area_grid.csv
+[Info   :Memoria IL2CPP] [Mod] Changed row [2].  x_start_point(-8 -> -7) y_start_point(-9 -> 0)
+```
 
 ### Add new entries
 We want to add new entries with ids `202201141, 202201142 and 202201143`
@@ -65,12 +70,23 @@ id,grid_width,grid_height,base_number,x_start_point,y_start_point
 202201142,16,16,400,-10,-10
 202201143,16,16,400,-5,-5
 ```
+Logs:
+```
+[Info   :Memoria IL2CPP] [Mod] Merging data from %StreamingAssets%\Mods\MyFirstMod\Assets/GameAssets/Serial/Data/Master/encount_area_grid.csv
+[Info   :Memoria IL2CPP] [Mod] Added new row: 202201141,16,16,400,-20,-20
+[Info   :Memoria IL2CPP] [Mod] Added new row: 202201142,16,16,400,-10,-10
+[Info   :Memoria IL2CPP] [Mod] Added new row: 202201143,16,16,400,-5,-5
+```
 
 ### Remove existing entry
 We want to remove entry with id `2`
 ```
 id
 -2
+```
+```
+[Info   :Memoria IL2CPP] [Mod] Merging data from %StreamingAssets%\Mods\MyFirstMod\Assets/GameAssets/Serial/Data/Master/encount_area_grid.csv
+[Info   :Memoria IL2CPP] [Mod] Removed existing row [2].  2,8,8,200,-8,-9
 ```
 
 ## Examples
