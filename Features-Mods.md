@@ -38,3 +38,42 @@ If the game is installed in `C:\Games\FINAL FANTASY PR` and we want to make chan
 * `C:\Games\FINAL FANTASY PR\FINAL FANTASY_Data\StreamingAssets\Mods\` is the path specified in [[configuration file|Features/Configuration]].
 * `Flying Fortress 5F - All Warmechs` - mod name
 * `Assets\GameAssets\Serial\Data\Master\monster_set.csv` - the name of the modified file 
+
+# Partial CSV
+
+Example: encount_area_grid.csv
+
+```
+id,grid_width,grid_height,base_number,x_start_point,y_start_point
+1,8,8,100,-8,-9
+2,8,8,200,-8,-9
+```
+
+### Change certain cell
+We want to change `x_start_point` and `y_start_point` of entry with id `2`
+
+```
+id,x_start_point,y_start_point
+2,-7,0
+```
+
+### Add new entries
+We want to add new entries with ids `202201141, 202201142 and 202201143`
+```
+id,grid_width,grid_height,base_number,x_start_point,y_start_point
+202201141,16,16,400,-20,-20
+202201142,16,16,400,-10,-10
+202201143,16,16,400,-5,-5
+```
+
+### Remove existing entry
+We want to remove entry with id `2`
+```
+id
+-2
+```
+
+## Examples
+There are some examples of mods that use Partial CSV: 
+* [[Flying Fortress 5F - All Warmechs|https://github.com/Albeoris/Memoria.FFPR/files/7828509/Flying.Fortress.5F.-.All.Warmechs.zip]]
+* [[Flying Fortress 5F - Warmech 100|https://github.com/Albeoris/Memoria.FFPR/files/7828510/Flying.Fortress.5F.-.Warmech.100.zip]]
