@@ -3,3 +3,6 @@
 * You can use [[Quick Save and Load|Features/Quick Save and Load]] (Default Keys: F5, F9)
 * You can [[export|Features/Export]], edit and [[import|Features/Import]] text and graphics resources (like characteristics of enemies) (Export disabled by default)
   * The [[mod system|Features/Mods]] allows you to add, remove and modify data from CSV files without changing the entire file. Thus, different mods can change different parts of the same file and not conflict with each other. 
+
+## Final Fantasy II
+* [[Color Secret Words and Key Items|Features/FF2/Color Secret Words and Key Items]] in conversations
