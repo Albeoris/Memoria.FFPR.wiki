@@ -91,5 +91,5 @@ id
 
 ## Examples
 There are some examples of mods that use Partial CSV: 
-* [[Flying Fortress 5F - All Warmechs|https://github.com/Albeoris/Memoria.FFPR/files/7828509/Flying.Fortress.5F.-.All.Warmechs.zip]]
-* [[Flying Fortress 5F - Warmech 100|https://github.com/Albeoris/Memoria.FFPR/files/7828510/Flying.Fortress.5F.-.Warmech.100.zip]]
+* [Flying Fortress 5F - All Warmechs.zip](https://github.com/Albeoris/Memoria.FFPR/files/7866825/Flying.Fortress.5F.-.All.Warmechs.zip)
+* [Flying Fortress 5F - Warmech 100.zip](https://github.com/Albeoris/Memoria.FFPR/files/7866826/Flying.Fortress.5F.-.Warmech.100.zip)
