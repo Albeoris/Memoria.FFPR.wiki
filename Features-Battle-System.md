@@ -14,7 +14,7 @@ Since some abilities are designed for a specific combat system, they may not wor
 
 ## Configuration
 
-All changes are **turned on by default**. To change them you need to edit the [[configuration file|Features/Configuration]].
+All changes are **turned off by default**. To change them you need to edit the [[configuration file|Features/Configuration]].
 
 ```
 [Battle.System]
