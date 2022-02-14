@@ -1,4 +1,4 @@
-Traditionally in Final Fantasy games, ATB gauge continues to fill up if the player hasn't selected any of the teams even if you set **waiting** mode. Thus, a player can wait for the move of the enemy or another character.
+Traditionally in Final Fantasy games, ATB gauge continues to fill up if the player hasn't selected any of commands even if you set **waiting** mode. Thus, a player can wait for the move of the enemy or another character.
 
 The options in this section allow you to override this behavior and wait for a command to be selected. 
 
