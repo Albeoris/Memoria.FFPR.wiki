@@ -9,3 +9,7 @@
 
 ## Final Fantasy II
 * [[Color Secret Words and Key Items|Features/FF2/Color Secret Words and Key Items]] in conversations
+
+## Final Fantasy VI
+* [[Easy Blitz|Features/FF2/Easy Blitz]]
+* [[Gau Improvements|Features/FF2/Gau Improvements]]
